@@ -1,0 +1,217 @@
+/* ===============================
+   GLOBAL
+================================= */
+body {
+    font-family: "Prompt", sans-serif;
+    line-height: 1.7;
+    scroll-behavior: smooth;
+    background-color: #f9f9f9;
+}
+
+/* เพิ่มระยะห่างแต่ละ section */
+section {
+    padding: 100px 0;
+}
+
+/* หัวข้อหลักแต่ละส่วน */
+section h2 {
+    margin-bottom: 60px;
+}
+
+/* ===============================
+   NAVBAR
+================================= */
+.navbar {
+    padding: 1rem 0;
+}
+
+/* ===============================
+   HERO SECTION
+================================= */
+.hero-section {
+    min-height: 100vh;
+    padding-top: 150px;
+    padding-bottom: 100px;
+}
+
+.hero-section h1 {
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.hero-section h2 {
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+.hero-section p {
+    margin-bottom: 35px;
+    font-size: 1.15rem;
+}
+
+.hero-section img {
+    max-width: 85%;
+    height: auto;
+}
+
+/* ===============================
+   FEATURES SECTION
+================================= */
+#features-section {
+    background-color: #f8f9fa;
+}
+
+.feature-hover {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.feature-hover:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card-body i {
+    margin-bottom: 20px;
+}
+
+/* ===============================
+   PRICING SECTION
+================================= */
+#price-list-section {
+    background-color: #fff;
+}
+
+.price-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.price-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* ปรับ header แต่ละการ์ด */
+.price-card .card-header {
+    font-size: 1.25rem;
+}
+
+.price-card .card-body {
+    padding: 2.5rem 2rem;
+}
+
+/* เพิ่มช่องไฟในแต่ละ list */
+.price-card ul li {
+    margin-bottom: 10px;
+}
+
+/* ===============================
+   TESTIMONIAL SECTION
+================================= */
+#testimonial-section {
+    background-color: #111;
+    color: #fff;
+}
+
+#testimonial-section blockquote {
+    line-height: 1.8;
+}
+
+.carousel-item {
+    padding: 40px 0;
+}
+
+/* ===============================
+   FOOTER
+================================= */
+footer {
+    padding-top: 80px;
+    padding-bottom: 60px;
+}
+
+footer h4 {
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+footer .fa-2x {
+    transition: all 0.2s ease;
+}
+
+footer a:hover {
+    color: #dc3545 !important;
+    opacity: 1 !important;
+}
+
+/* ===============================
+   UTILITIES
+================================= */
+.py-6 {
+    padding-top: 6rem !important;
+    padding-bottom: 6rem !important;
+}
+
+.pulse-button {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(220, 53, 69, 0.4); }
+    70% { box-shadow: 0 0 0 20px rgba(220, 53, 69, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(220, 53, 69, 0); }
+}
+/*
+หน้า Abolut
+
+/* style.css */
+
+/* --- สีหลัก --- */
+:root {
+    --avira-red: #dc3545; 
+    --avira-dark: #000000;
+}
+
+/* ปรับสีหลักของ Bootstrap ให้เป็นธีม Avira */
+.text-danger { color: var(--avira-red) !important; }
+.btn-danger { background-color: var(--avira-red) !important; border-color: var(--avira-red) !important; }
+
+/* --- ส่วน Header/Hero Section --- */
+.hero-section {
+    min-height: 90vh; /* ให้ Hero Section มีขนาดใหญ่เต็มจอ */
+    padding-top: 70px; /* ชดเชย NavBar fixed-top */
+}
+.btn-xl {
+    padding: 1rem 2rem;
+    font-size: 1.25rem;
+}
+
+/* --- Features Section: Hover Effect ที่ไม่ซ้ำใคร --- */
+.feature-hover {
+    transition: all 0.3s ease;
+}
+.feature-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 1rem 2rem rgba(0, 0, 0, .15) !important;
+    border: 1px solid var(--avira-red) !important;
+}
+
+/* --- Testimonial Section: ทำให้ปุ่มควบคุมดูดีบนพื้นหลังเข้ม --- */
+#testimonial-section .carousel-control-prev-icon,
+#testimonial-section .carousel-control-next-icon {
+    filter: invert(1); /* ทำให้ปุ่มควบคุมสีขาวเด่นบนพื้นหลังดำ */
+}
+
+/* --- Animation: สำหรับปุ่มกระตุ้น CTA (สร้างความไม่ซ้ำใคร) --- */
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(220, 53, 69, 0.5);
+    }
+    70% {
+        box-shadow: 0 0 0 15px rgba(220, 53, 69, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(220, 53, 69, 0);
+    }
+}
+.pulse-button {
+    animation: pulse 2s infinite;
+}
